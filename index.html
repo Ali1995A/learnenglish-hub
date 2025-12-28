@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="LearnEnglish Hub：收录听说读写、词汇语法、备考与工具等高质量资源，支持搜索、分类筛选与收藏。"
+    />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000" />
+    <title>LearnEnglish Hub</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到内容</a>
+
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="brand">
+          <div class="brand__mark" aria-hidden="true">EN</div>
+          <div class="brand__text">
+            <div class="brand__title">LearnEnglish Hub</div>
+            <div class="brand__subtitle">Search · Filter · Favorite</div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="search">
+            <label class="sr-only" for="q">搜索</label>
+            <input
+              id="q"
+              class="search__input"
+              type="search"
+              placeholder="搜索：词典 / 听力 / 口语 / 雅思 …（按 / 快速聚焦）"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              enterkeyhint="search"
+            />
+            <button id="clearBtn" class="icon-btn" type="button" title="清空搜索" aria-label="清空搜索">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <div class="toolbar">
+            <button id="favOnlyBtn" class="pill" type="button" aria-pressed="false" title="只看收藏">
+              只看收藏
+            </button>
+            <button id="themeBtn" class="pill" type="button" aria-pressed="false" title="切换主题">
+              主题
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filters">
+        <div class="filters__inner">
+          <div class="chips" id="categoryChips" aria-label="分类筛选"></div>
+          <div class="meta" id="metaLine" aria-live="polite"></div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="main" tabindex="-1">
+      <section class="grid" id="cards" aria-label="资源列表"></section>
+
+      <section class="empty" id="emptyState" hidden>
+        <h2>没有匹配的结果</h2>
+        <p>试试清空搜索、切换分类，或关闭“只看收藏”。</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div>
+          数据来源：<code>data/links_7cat.json</code>（可自行增删）
+        </div>
+        <div class="footer__hint">
+          快捷键：<kbd>/</kbd> 聚焦搜索 · <kbd>Esc</kbd> 清空
+        </div>
+      </div>
+    </footer>
+
+    <noscript>
+      <div class="noscript">
+        需要启用 JavaScript 才能使用搜索/筛选/收藏功能。
+      </div>
+    </noscript>
+
+    <script src="assets/app.js" defer></script>
+  </body>
+</html>

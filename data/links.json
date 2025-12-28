@@ -1,0 +1,115 @@
+[
+  {
+    "id": "bbc-learning-english",
+    "name": "BBC Learning English",
+    "url": "https://www.bbc.co.uk/learningenglish",
+    "category": "综合",
+    "description": "新闻英语、发音、语法、词汇与短课，内容更新稳定。",
+    "tags": ["听力", "词汇", "语法", "发音", "新闻"]
+  },
+  {
+    "id": "voa-learning-english",
+    "name": "VOA Learning English",
+    "url": "https://learningenglish.voanews.com/",
+    "category": "听力",
+    "description": "慢速英语、时事与专题节目，适合循序渐进训练听力。",
+    "tags": ["听力", "新闻", "慢速"]
+  },
+  {
+    "id": "ted",
+    "name": "TED",
+    "url": "https://www.ted.com/",
+    "category": "听力",
+    "description": "高质量演讲内容，可配合字幕做精听/泛听与表达积累。",
+    "tags": ["听力", "演讲", "表达", "字幕"]
+  },
+  {
+    "id": "youglish",
+    "name": "YouGlish",
+    "url": "https://youglish.com/",
+    "category": "口语",
+    "description": "用真实视频场景查询单词发音与用法，适合纠音与语感训练。",
+    "tags": ["口语", "发音", "用法", "例句"]
+  },
+  {
+    "id": "forvo",
+    "name": "Forvo",
+    "url": "https://forvo.com/",
+    "category": "发音",
+    "description": "母语者发音库，适合对比英美音与词汇发音查证。",
+    "tags": ["发音", "词汇", "母语者"]
+  },
+  {
+    "id": "cambridge-dictionary",
+    "name": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/",
+    "category": "词典",
+    "description": "权威英英词典，含发音、例句、词组搭配等。",
+    "tags": ["词典", "发音", "例句", "搭配"]
+  },
+  {
+    "id": "oxford-learner",
+    "name": "Oxford Learner’s Dictionaries",
+    "url": "https://www.oxfordlearnersdictionaries.com/",
+    "category": "词典",
+    "description": "学习者词典，例句与释义清晰，适合建立语义网络。",
+    "tags": ["词典", "学习者", "例句"]
+  },
+  {
+    "id": "language-tool",
+    "name": "LanguageTool",
+    "url": "https://languagetool.org/",
+    "category": "写作",
+    "description": "语法与拼写检查工具，可用于写作自检与改写提示。",
+    "tags": ["写作", "语法", "校对", "工具"]
+  },
+  {
+    "id": "hemingway",
+    "name": "Hemingway Editor",
+    "url": "https://hemingwayapp.com/",
+    "category": "写作",
+    "description": "提升英文句子可读性，减少冗长与被动语态。",
+    "tags": ["写作", "可读性", "改写"]
+  },
+  {
+    "id": "anki",
+    "name": "Anki",
+    "url": "https://apps.ankiweb.net/",
+    "category": "词汇",
+    "description": "间隔重复记忆工具，适合构建个人单词/句子卡片库。",
+    "tags": ["词汇", "记忆", "SRS"]
+  },
+  {
+    "id": "quizlet",
+    "name": "Quizlet",
+    "url": "https://quizlet.com/",
+    "category": "词汇",
+    "description": "单词卡与练习集合，适合快速复习与课堂配合。",
+    "tags": ["词汇", "卡片", "练习"]
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "url": "https://www.grammarly.com/",
+    "category": "写作",
+    "description": "写作纠错与表达建议（部分功能付费）。",
+    "tags": ["写作", "语法", "表达"]
+  },
+  {
+    "id": "ielts",
+    "name": "IELTS Official",
+    "url": "https://www.ielts.org/",
+    "category": "备考",
+    "description": "雅思官方信息与备考资源入口（根据所在地区会有所不同）。",
+    "tags": ["雅思", "备考", "官方"]
+  },
+  {
+    "id": "toefl",
+    "name": "ETS TOEFL",
+    "url": "https://www.ets.org/toefl",
+    "category": "备考",
+    "description": "托福官方信息与备考资源入口。",
+    "tags": ["托福", "备考", "官方"]
+  }
+]
+

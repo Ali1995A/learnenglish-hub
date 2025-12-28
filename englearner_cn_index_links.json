@@ -1,0 +1,1451 @@
+{
+  "page": {
+    "title": "EngLearner - 英语学习工具导航网站 - 学英语不求人",
+    "url": "https://www.englearner.site/cn/index.html"
+  },
+  "count": 206,
+  "resources": [
+    {
+      "category": "教辅资料",
+      "name": "雅思最全资料合集",
+      "url": "https://pan.quark.cn/s/f32d9c3d8803",
+      "description": "雅思最新最全真题、教材、网课资源合集",
+      "logo": "https://00388388.xyz/asset/logos/IELTS.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "托福备考资料合集",
+      "url": "https://pan.quark.cn/s/5e059e2a76dc",
+      "description": "托福英语考试超全真题、教材、网课资料合集",
+      "logo": "https://00388388.xyz/asset/logos/toefl.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "考研英语资料合集",
+      "url": "https://pan.quark.cn/s/5f692bbc8d69",
+      "description": "超全考研英语教材、真题、课程资料包",
+      "logo": "https://00388388.xyz/asset/logos/kaoyan.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "四六级英语资料大全",
+      "url": "https://pan.quark.cn/s/dcdaccc42f93",
+      "description": "超全大学英语四六级备考真题，网课合集资料包",
+      "logo": "https://00388388.xyz/asset/logos/cet.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "TEM-8英专八级备考资料",
+      "url": "https://pan.quark.cn/s/d05a36d100aa",
+      "description": "英专八级考试往年真题，网课教程资料整理",
+      "logo": "https://00388388.xyz/asset/logos/TEM-8.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "中学英语资料大全",
+      "url": "https://pan.quark.cn/s/060f398030e1",
+      "description": "初中/高中英语学霸复习笔记，必刷题等各类有用资料整理",
+      "logo": "https://00388388.xyz/asset/logos/high-school.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "新概念英语全套教学资源",
+      "url": "https://pan.quark.cn/s/6ef2ff7f9e64",
+      "description": "新概念英语1-4册 | 全套教材电子版、视频、音频资料大全",
+      "logo": "https://00388388.xyz/asset/logos/NewConcept.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "学前英语教育",
+      "url": "https://pan.quark.cn/s/f7976be9211b",
+      "description": "1000+部英语启蒙动画，110部全英动画电影合集",
+      "logo": "https://00388388.xyz/asset/logos/kindergarden.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "BEC英语资料大全",
+      "url": "https://pan.quark.cn/s/900096ef5ecb",
+      "description": "BEC考试词汇、口语要点、备考笔记等各种资料",
+      "logo": "https://00388388.xyz/asset/logos/BEC.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "剑桥英语Unlock 0-5级全套教材",
+      "url": "https://pan.quark.cn/s/54beccaae666",
+      "description": "剑桥英语Unlock全套教科书，英语基础好，预备留学高中生的必备教材",
+      "logo": "https://00388388.xyz/asset/logos/cambridgespokenenglish.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "KET考试资料大全",
+      "url": "https://pan.quark.cn/s/d1d693e454c6",
+      "description": "KET考试超全备考教材、网课、往年真题资料合集",
+      "logo": "https://00388388.xyz/asset/logos/ket.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "PET考试资料大全",
+      "url": "https://pan.quark.cn/s/d88cd62de482",
+      "description": "PET考试超全备考教材、网课、往年真题资料合集",
+      "logo": "https://00388388.xyz/asset/logos/pet.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "FCE考试资料大全",
+      "url": "https://pan.quark.cn/s/f4e56bdb9516",
+      "description": "FCE考试超全备考教材、网课、往年真题资料合集",
+      "logo": "https://00388388.xyz/asset/logos/fce.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "PTE备考资料大全",
+      "url": "https://pan.quark.cn/s/a105139b0ce0",
+      "description": "PTE考试超全备考教材、网课教程、真题预测题资料合集等",
+      "logo": "https://00388388.xyz/asset/logos/PTE.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "CATTI翻译资格水平考试资料（二三级）",
+      "url": "https://pan.quark.cn/s/272f74184a08",
+      "description": "CATTI二三级口译+笔译超全备考教材、真题资料",
+      "logo": "https://00388388.xyz/asset/logos/CATTI.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "托业TOEIC备考资料大全",
+      "url": "https://pan.quark.cn/s/e88c6f2567e9",
+      "description": "托业考试教程网课，全真题模拟题各类资料超全合集",
+      "logo": "https://00388388.xyz/asset/logos/TOEIC.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "GRE备考资料精选",
+      "url": "https://pan.quark.cn/s/edc9cc81f058",
+      "description": "很全的GRE备考资料，全科网课/词汇/数学/写作/阅读分类整理齐全",
+      "logo": "https://00388388.xyz/asset/logos/GRE.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "GMAT全科备考资料精选",
+      "url": "https://pan.quark.cn/s/d70a932fc5cd",
+      "description": "GMAT全科备考资料包，词汇/真题/模考/网课/技巧啥都有",
+      "logo": "https://00388388.xyz/asset/logos/GMAT.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "SAT备考复习资料精选",
+      "url": "https://pan.quark.cn/s/87cd65837aa1",
+      "description": "超级大份的SAT备考复习资料，历年真题/词汇/阅读/数学多个分类整理",
+      "logo": "https://00388388.xyz/asset/logos/SAT.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "dkenglish",
+      "url": "https://pan.quark.cn/s/0498e7dafb7b",
+      "description": "著名教学丛书，超详细英语单词、语法、短句等彩色图解教学，值得下载！",
+      "logo": "https://00388388.xyz/asset/logos/dkenglish.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "EnglishinUse系列丛书",
+      "url": "https://www.englearner.site/cn/English%20in%20Use%E7%B3%BB%E5%88%97%E4%B8%9B%E4%B9%A6%E5%85%A8%E5%A5%97%E5%90%88%E9%9B%86",
+      "description": "著名的英语教学丛书全套资料，包括词汇，语法，俗语和短语搭配等学习教程",
+      "logo": "https://00388388.xyz/asset/logos/englishinuse.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "kidsbox",
+      "url": "https://www.englearner.site/cn/Kid's%20Box%E5%89%91%E6%A1%A5%E5%9B%BD%E9%99%85%E5%B0%91%E5%84%BF%E8%8B%B1%E8%AF%AD%E6%95%99%E6%9D%90%E5%85%A8%E9%9B%86%EF%BC%88%E7%AC%AC1-3%E7%89%88%EF%BC%89",
+      "description": "知名的儿童英语教材，包含课本，音频，闪卡和练习题等全套资料",
+      "logo": "https://00388388.xyz/asset/logos/kidsbox.webp"
+    },
+    {
+      "category": "教辅资料",
+      "name": "全国各地英语课本",
+      "url": "https://www.englearner.site/cn/%E5%85%A8%E5%9B%BD%E5%90%84%E5%9C%B0%E5%B0%8F%E5%AD%A6%E5%88%9D%E4%B8%AD%E9%AB%98%E4%B8%AD1-12%E5%B9%B4%E7%BA%A7%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC%E5%A4%A7%E5%85%A8",
+      "description": "国内不同出版社的小学至高中英语课本电子版合集，方便大家对照学习",
+      "logo": "https://00388388.xyz/asset/logos/E_textbook.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "英语等级测试工具",
+      "url": "https://preply.com/en/language-tests/english",
+      "description": "36道题目了解你的英语水平，以便制定合适学习计划",
+      "logo": "https://00388388.xyz/asset/logos/preply.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "成人英语速成指南",
+      "url": "https://mirror.xyz/abetterweb3.eth/mn5hFTBz3PzvL-o8BtkDd12TPlrGNPZcasuTg2lpeUg",
+      "description": "离开学校并工作多年的成年人如何快速学英语？（附资源及工具）",
+      "logo": "https://00388388.xyz/asset/logos/adult.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "英语自学指南",
+      "url": "https://bewaters.me/limxtop/2021/08/18/English-introduction/",
+      "description": "英语自学教学，教你如何系统性训练和实践、单词记忆、写作、听说",
+      "logo": "https://00388388.xyz/asset/logos/self-learn.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "英语进阶指南",
+      "url": "https://babyyoung.gitbook.io/english-level-up-tips/",
+      "description": "英语水平到达瓶颈期该如何进阶？看完这篇或许有些启发",
+      "logo": "https://00388388.xyz/asset/logos/level-up.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "专业英语提升教学",
+      "url": "https://vvyst0z7tes.feishu.cn/wiki/HQuawZepyiwNiNkImw6c00IXnmc",
+      "description": "超详尽+结构化的英语学习路径，细致讲解从A0到C+各个等级阶段如何学习",
+      "logo": "https://00388388.xyz/asset/logos/phd.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "程序员英语学习指南",
+      "url": "https://a-programmers-guide-to-english.harryyu.me/",
+      "description": "专为程序员编写的英语学习指南，用程序员易于理解的方式教你学习英语",
+      "logo": "https://00388388.xyz/asset/logos/programmer.webp"
+    },
+    {
+      "category": "基础学习",
+      "name": "英语语法速成",
+      "url": "https://hzpt-inet-club.github.io/english-note/guide/grammar.html",
+      "description": "一份极简的英语语法知识讲解漫画，适合零基础的朋友",
+      "logo": "https://00388388.xyz/asset/logos/infant_baby.webp"
+    },
+    {
+      "category": "基础学习",
+      "name": "语法俱乐部",
+      "url": "https://llwslc.github.io/grammar-club/",
+      "description": "一部详细版的语法教学书籍，从简单到复杂句型细致讲解",
+      "logo": "https://00388388.xyz/asset/logos/yufaclub.webp"
+    },
+    {
+      "category": "基础学习",
+      "name": "英语兔语法精讲合集",
+      "url": "https://www.bilibili.com/video/BV1XY411J7aG/",
+      "description": "一个在B站上最好的语法教学视频，3000万+次播放",
+      "logo": "https://00388388.xyz/asset/logos/englishrabbit.webp"
+    },
+    {
+      "category": "基础学习",
+      "name": "英语兔免费音标课",
+      "url": "https://www.bilibili.com/video/BV1iV411z7Nj",
+      "description": "适合中国宝宝体质的超详细英语音标教学课程",
+      "logo": "https://00388388.xyz/asset/logos/englishrabbit.webp"
+    },
+    {
+      "category": "基础学习",
+      "name": "英语兔极简自然拼读教程",
+      "url": "https://www.bilibili.com/video/BV14841117gz",
+      "description": "免费英语自然拼读极简教程（简洁、高效 | 半小时内打牢基础）",
+      "logo": "https://00388388.xyz/asset/logos/englishrabbit.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "儿童版音标+自然拼读教学",
+      "url": "https://pan.quark.cn/s/4f83ee21fb12",
+      "description": "一份适合儿童教学用的英语音标和自然教学课程",
+      "logo": "https://00388388.xyz/asset/logos/childrenphonebitc.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "engVid",
+      "url": "https://www.engvid.com/",
+      "description": "一个向世界各地的英语学习者提供公益性、纯英文视频教学的网站",
+      "logo": "https://00388388.xyz/asset/logos/engvid.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "西瓜英语",
+      "url": "https://learnenai.com/",
+      "description": "AI加持的帮你自学新概念英语的网站，非常适合初学者逐级学习英语",
+      "logo": "https://00388388.xyz/asset/logos/xigua.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "LetMeEnglish",
+      "url": "https://letmeenglish.com/",
+      "description": "一个提供优质基础英语语法，句法和听力训练的网站，非常适合初学者学习",
+      "logo": "https://00388388.xyz/asset/logos/LME.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "Kizclub",
+      "url": "https://www.kizclub.com/",
+      "description": "幼教英语必备！免费提供各种英语故事书、单词卡片和教学图示等资源下载",
+      "logo": "https://00388388.xyz/asset/logos/kizclub.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "LanguageGuide",
+      "url": "https://www.englearner.site/cn/Language%20Guide",
+      "description": "提供基础词汇如身体部位、颜色等点读教学，并有听力练习，更支持18种语言",
+      "logo": "https://00388388.xyz/asset/logos/languageguide.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "极速英语",
+      "url": "https://www.englearner.site/cn/%E6%9E%81%E9%80%9F%E8%8B%B1%E8%AF%AD-Run%20to%20English",
+      "description": "免费在线点读新概念英语课文，并附有生词解析、课文解析和习题练习等",
+      "logo": "https://00388388.xyz/asset/logos/run-to-english.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "NCE-ichochy",
+      "url": "https://www.englearner.site/cn/NCE-ichochy",
+      "description": "超简约新概念英语在线点读网，只有最基础的课文朗读，单句点读功能",
+      "logo": "https://00388388.xyz/asset/logos/nce-ichochy.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "NCE-Flow",
+      "url": "https://www.englearner.site/cn/NCE%20Flow",
+      "description": "极简新概念英语在线点读，可设置连读、点读、跟读或听读模式",
+      "logo": "https://00388388.xyz/asset/logos/nce-flow.webp"
+    },
+    {
+      "category": "方法论",
+      "name": "Cbeebies",
+      "url": "https://www.englearner.site/cn/Cbeebies",
+      "description": "BBC为6岁以下儿童建立的英语启蒙网站，内有多种动画、游戏、手工教材",
+      "logo": "https://00388388.xyz/asset/logos/cbeebies.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "英文原著3750册",
+      "url": "https://pan.quark.cn/s/61d2dab69a84",
+      "description": "免费自取 | 3750本英文原版电子书合集",
+      "logo": "https://00388388.xyz/asset/logos/Novel.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "书虫系列双语小说",
+      "url": "https://pan.quark.cn/s/dec561b8ee4c",
+      "description": "免费自取 | 全套书虫系列牛津英汉双语小说大全",
+      "logo": "https://00388388.xyz/asset/logos/shuchong.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "AmericanLiterature",
+      "url": "https://americanliterature.com/",
+      "description": "一个可以免费看英文原版儿童读物的网站",
+      "logo": "https://00388388.xyz/asset/logos/americanliterature.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "Bilinguis",
+      "url": "http://zh.bilinguis.com/",
+      "description": "在线免费双语小说读物网站，有多种外文名著小说资源",
+      "logo": "https://00388388.xyz/asset/logos/Bilinguis.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "WuxiaWorld-武侠世界",
+      "url": "https://www.wuxiaworld.com/",
+      "description": "免费读英文版武侠小说的网站，适合武侠控",
+      "logo": "https://00388388.xyz/asset/logos/wuxiaworld.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "Longreads",
+      "url": "https://longreads.com/",
+      "description": "提供长篇文章阅读材料在线阅读的免费网站",
+      "logo": "https://00388388.xyz/asset/logos/longreads.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "english-short-stories-for-beginners",
+      "url": "https://www.english-for-students.com/Short-Stories.html",
+      "description": "为英语初学者提供新手友好难度的短篇小说阅读材料",
+      "logo": "https://00388388.xyz/asset/logos/englishforstudent.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "TypeLit",
+      "url": "https://www.typelit.io/",
+      "description": "通过边看文学作品边边打字提高你阅读效果的网站",
+      "logo": "https://00388388.xyz/asset/logos/typelit.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "MangaPanda",
+      "url": "https://mangapanda.onl/",
+      "description": "一个能边看漫画边学英语的网站，有各种日漫的英文版！",
+      "logo": "https://00388388.xyz/asset/logos/pandamanga.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "Godacomic",
+      "url": "https://manhuascans.org/",
+      "description": "看漫画学英语的网站，国漫比较多",
+      "logo": "https://00388388.xyz/asset/logos/godacomic.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "MangaDex",
+      "url": "https://mangadex.org/",
+      "description": "全英漫画资源网站，主题丰富日漫韩漫中漫都有",
+      "logo": "https://00388388.xyz/asset/logos/MangaDex.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "imgur",
+      "url": "https://imgur.com/",
+      "description": "大型英语梗图社区，了解国外流行梗和流行文化的好地方",
+      "logo": "https://00388388.xyz/asset/logos/imgur.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "100WordStory",
+      "url": "https://100wordstory.org/",
+      "description": "在线100字英文短故事网站，形式简短适合碎片阅读，增进阅读理解",
+      "logo": "https://00388388.xyz/asset/logos/100stroy.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "PoopFiction",
+      "url": "https://readpoopfiction.com/",
+      "description": "顾名思义一个提供厕所读物的网站，随机刷新短篇小故事，适合轻松阅读",
+      "logo": "https://00388388.xyz/asset/logos/poopfiction.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "Obooko",
+      "url": "https://www.obooko.com/",
+      "description": "能免费下载英文电子书的网站",
+      "logo": "https://00388388.xyz/asset/logos/obooko.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "Freedium",
+      "url": "https://freedium.cfd/",
+      "description": "一个能让你免费阅读Medium文章的黑科技工具",
+      "logo": "https://00388388.xyz/asset/logos/freedium.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "Buzzing",
+      "url": "https://www.buzzing.cc/",
+      "description": "国外热闻聚合网站，大量英语新闻原文，非常好的阅读材料",
+      "logo": "https://00388388.xyz/asset/logos/Buzzing.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "English-News-In-Levels",
+      "url": "https://englishnewsinlevels.com/",
+      "description": "分级新闻阅读网站，带音频朗读和阅读理解题测试功能，强烈推荐新手使用",
+      "logo": "https://00388388.xyz/asset/logos/englishnewsinlevel.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "Breaking-News-English",
+      "url": "https://breakingnewsenglish.com/",
+      "description": "将同篇新闻分成不同难度等级的新闻网站，十分适合初学者",
+      "logo": "https://00388388.xyz/asset/logos/breakingnews.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "ChinaDaily",
+      "url": "https://global.chinadaily.com.cn/china",
+      "description": "中国国家英文日报网站，关注国内时事，非常适合备考四六级的同学",
+      "logo": "https://00388388.xyz/asset/logos/chinadaily.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "MGReader",
+      "url": "https://mgreader.com/",
+      "description": "高质量免费外刊杂志在线阅读和下载网站，资源丰富多样",
+      "logo": "https://00388388.xyz/asset/logos/mgreader.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "MagazineLib",
+      "url": "https://magazinelib.com/",
+      "description": "可以免费浏览和下载全球英文杂志的网站",
+      "logo": "https://00388388.xyz/asset/logos/magazine.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "蓝思-find-a-book",
+      "url": "https://hub.lexile.com/find-a-book/",
+      "description": "帮你根据自己的英语水平找到合适的读物的网站",
+      "logo": "https://00388388.xyz/asset/logos/lexile.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "英语外刊精读(2020-2024)",
+      "url": "https://pan.quark.cn/s/f682c0d0232f",
+      "description": "2020-2024年度外刊阅读精选，彩色PDF带生词注解非常适合学习",
+      "logo": "https://00388388.xyz/asset/logos/magselected.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "中华文化英文知识库",
+      "url": "https://culturepedia.chinadaily.com.cn/",
+      "description": "官方中华文化英文宣传网站，有各类官方翻译非常适合备考四六级和翻译考试的朋友",
+      "logo": "https://00388388.xyz/asset/logos/culturalpedia.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "英语小说网",
+      "url": "https://yingyuxiaoshuo.com/",
+      "description": "一个可以免费在线阅读原版英文小说与双语名著的高品质英语阅读平台",
+      "logo": "https://00388388.xyz/asset/logos/yingyuxiaoshuo.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "English-e-Reader",
+      "url": "https://www.englearner.site/cn/English%20e-Reader",
+      "description": "免费英语分级读物网站，现代小说较多，支持多种格式电子书及朗读音频下载",
+      "logo": "https://00388388.xyz/asset/logos/english-e-reader.webp"
+    },
+    {
+      "category": "阅读材料",
+      "name": "Esl-Bits",
+      "url": "https://www.englearner.site/cn/Esl-Bits",
+      "description": "提供丰富的英语有声书资源，经典名著小说资源多，能练阅读也能练听力",
+      "logo": "https://00388388.xyz/asset/logos/esl-bits.webp"
+    },
+    {
+      "category": "助读工具",
+      "name": "ENPUZ",
+      "url": "https://enpuz.com/",
+      "description": "在线英语句子语法分析工具，看不懂的句子找它分析！",
+      "logo": "https://00388388.xyz/asset/logos/ENUPZ.webp"
+    },
+    {
+      "category": "助读工具",
+      "name": "Wordflow",
+      "url": "https://wordflow.click/",
+      "description": "超实用的英语长难句在线分析工具，帮你突破阅读障碍",
+      "logo": "https://00388388.xyz/asset/logos/wordflow.webp"
+    },
+    {
+      "category": "助读工具",
+      "name": "PDFMathTranslate",
+      "url": "https://github.com/Byaidu/PDFMathTranslate",
+      "description": "实用PDF文档翻译及双语对照工具，适合需要做外语学术论文阅读的朋友们。",
+      "logo": "https://00388388.xyz/asset/logos/pdfmath.webp"
+    },
+    {
+      "category": "助读工具",
+      "name": "沉浸式翻译插件",
+      "url": "https://immersivetranslate.com/zh-Hans/",
+      "description": "一个非常好用的网页沉浸式翻译插件，准确率高，并可控制指定翻译段落",
+      "logo": "https://00388388.xyz/asset/logos/immersivetranslate.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "100篇TED演讲视频",
+      "url": "https://pan.quark.cn/s/9651c64d1a03",
+      "description": "100篇TED演讲视频宝贵资源，并带标注版PDF文稿，非常方便",
+      "logo": "https://00388388.xyz/asset/logos/ted.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "Yousack",
+      "url": "https://www.youzack.com/ListeningExercise/ListeningIndex/",
+      "description": "包含了雅思/托福/专四专八/CET四六级等各类听力材料大全，非常适合磨耳",
+      "logo": "https://00388388.xyz/asset/logos/youzack.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "6-Minute-English",
+      "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+      "description": "BBC旗下的六分钟听新闻播客栏目，很适合零碎时候听，支持音频下载",
+      "logo": "https://00388388.xyz/asset/logos/BBClearning.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "Elllo",
+      "url": "https://www.elllo.org/",
+      "description": "从A1-C2有适合不同等级英语学习者的听力材料，对新手非常友好",
+      "logo": "https://00388388.xyz/asset/logos/elllo.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "National-public-radio",
+      "url": "https://www.npr.org/podcasts-and-shows/",
+      "description": "有声美国新闻网站，语速适中内容丰富，适合泛听",
+      "logo": "https://00388388.xyz/asset/logos/NPR.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "VOA英语新闻",
+      "url": "https://www.voanews.com/",
+      "description": "美国本土有声英语新闻，语速飞快，适合高阶学习者",
+      "logo": "https://00388388.xyz/asset/logos/VOA.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "VOA慢速英语",
+      "url": "https://www.21voa.com/",
+      "description": "VOA新闻听力材料的慢速版，比较适合初学者",
+      "logo": "https://00388388.xyz/asset/logos/21VOA.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "Engoo-daily-news",
+      "url": "https://engoo.com/app/daily-news",
+      "description": "题材多样的英文新闻网站，每篇文章都列出生词和听力题目，帮你理解文章。",
+      "logo": "https://00388388.xyz/asset/logos/engoo.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "Loyalbooks",
+      "url": "https://www.loyalbooks.com/",
+      "description": "一个可以免费听英文有声小说的网站，支持音频下载",
+      "logo": "https://00388388.xyz/asset/logos/Loyalbook.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "Storynory",
+      "url": "https://www.storynory.com/",
+      "description": "有声英语童话故事朗读网站，内容简单易理解，非常适合儿童和初学者",
+      "logo": "https://00388388.xyz/asset/logos/storynory.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "ListeningExpress",
+      "url": "https://www.listeningexpress.com/",
+      "description": "可以听VOA常速/慢速，CNN，BBC各种新闻音频的网站，可调节播放速度",
+      "logo": "https://00388388.xyz/asset/logos/listeningexpress.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "Sao-fm",
+      "url": "https://sao.fm/",
+      "description": "能在线收听全球3万多个电台的网站，大量英文电台资源，音乐娱乐类型较多",
+      "logo": "https://00388388.xyz/asset/logos/saofm.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "Big-Radio",
+      "url": "https://big-radio.net/",
+      "description": "可收听全球多个国家地区的新闻及娱乐电台，支持按国家分类选电台",
+      "logo": "https://00388388.xyz/asset/logos/big-radio_net.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "RadioStay",
+      "url": "https://radiostay.com/",
+      "description": "在线听全球电台的网站，收录了全球10万多个电台资源，题材丰富",
+      "logo": "https://00388388.xyz/asset/logos/radiostay.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "OneStop-Radio",
+      "url": "https://theonestopradio.com/",
+      "description": "收录全球230+个国家6万多个电台，支持按国家/语言/兴趣/品牌分类选听",
+      "logo": "https://00388388.xyz/asset/logos/onestopradio.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "Radio-Garden",
+      "url": "https://radio.garden/",
+      "description": "通过卫星地图选点进行附近电台收听的网站，英文电台资源多，特效酷炫",
+      "logo": "https://00388388.xyz/asset/logos/Radio-Garden.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "历年高考英语听力资料包",
+      "url": "https://www.englearner.site/cn/%E5%8E%86%E5%B9%B4%E9%AB%98%E8%80%83%E8%8B%B1%E8%AF%AD%E5%90%AC%E5%8A%9B%E8%B5%84%E6%96%99%E5%8C%85%20(2015-2024)",
+      "description": "2015-2024年高考英语听力音频MP3+原文资料合集",
+      "logo": "https://00388388.xyz/asset/logos/Gaokao_Listening.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "MyFlixer",
+      "url": "https://myflixerz.to/home",
+      "description": "可以免费看英语电影的网站，可关字幕，适合爱啃生肉的朋友",
+      "logo": "https://00388388.xyz/asset/logos/myflixer.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "Kimivod",
+      "url": "https://kimivod.com/vod/show/id/8.html",
+      "description": "可以免费看各种美剧英剧的宝藏网站，资源丰富，用来磨耳不要太好",
+      "logo": "https://00388388.xyz/asset/logos/kimivod.webp"
+    },
+    {
+      "category": "听力材料",
+      "name": "我爱ABC",
+      "url": "https://www.oiabc.net/",
+      "description": "专门分享儿童英语早教资源网站，如英语动画片、儿歌、英语启蒙课程等",
+      "logo": "https://00388388.xyz/asset/logos/woaiabc.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "巴别英语",
+      "url": "https://www.babelabc.com/",
+      "description": "可以看美剧练习英语听力的实用网站，支持单句复读/开关字幕/听写填空",
+      "logo": "https://00388388.xyz/asset/logos/babelabc.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "英配部落",
+      "url": "https://mobile.edatribe.com/",
+      "description": "可以在线免费看英语配音日漫动画的网站",
+      "logo": "https://00388388.xyz/asset/logos/yingpeiblog.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "Cineby",
+      "url": "https://www.cineby.app/",
+      "description": "在线免费看英美剧/外语电影/动漫/综艺的网站，简洁无广告",
+      "logo": "https://00388388.xyz/asset/logos/cineby.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "Bitcine",
+      "url": "https://www.bitcine.app/",
+      "description": "另一个在线免费看英美剧/外语电影/动漫/综艺的网站，简洁无广告",
+      "logo": "https://00388388.xyz/asset/logos/bitcine.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "Freek-to",
+      "url": "https://freek.to/",
+      "description": "（有广告）在线免费看英美剧/外语电影/动漫/综艺的网站",
+      "logo": "https://00388388.xyz/asset/logos/freek.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "Nunflix",
+      "url": "https://nunflix.org/",
+      "description": "（有广告）在线免费看英美剧/外语电影/动漫/综艺的网站",
+      "logo": "https://00388388.xyz/asset/logos/nunflix.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "iHavenotv",
+      "url": "https://www.englearner.site/cn/iHavenotv",
+      "description": "免费在线看外语纪录片网站，资源涵盖国家地理、发现频道等。有弹窗广告",
+      "logo": "https://00388388.xyz/asset/logos/ihavenotv.webp"
+    },
+    {
+      "category": "视频磨耳",
+      "name": "BBC外语记录片合集",
+      "url": "https://pan.quark.cn/s/c857233e3cd5",
+      "description": "BBC外语纪录片专题【78合集972GB】",
+      "logo": "https://00388388.xyz/asset/logos/documentary.webp"
+    },
+    {
+      "category": "听力测试",
+      "name": "Numblr",
+      "url": "https://numblr.io/",
+      "description": "专门针对数字、时间、手机号等英文进行听力磨耳训练的工具",
+      "logo": "https://00388388.xyz/asset/logos/numblr.webp"
+    },
+    {
+      "category": "听力测试",
+      "name": "ESL-Lab",
+      "url": "https://www.esl-lab.com/",
+      "description": "听力考试模拟训练网站，听完后会有相应的选择题要你完成",
+      "logo": "https://00388388.xyz/asset/logos/esl-lab.webp"
+    },
+    {
+      "category": "听力测试",
+      "name": "DailyDictation",
+      "url": "https://dailydictation.com/",
+      "description": "精听练习网站，有不同类型听力材料，听完后需要你将完整英文句子拼写出来",
+      "logo": "https://00388388.xyz/asset/logos/DailyDictation.webp"
+    },
+    {
+      "category": "听力测试",
+      "name": "Coolielts酷鸭",
+      "url": "https://practise.coolielts.com/",
+      "description": "一个雅思单词听写测试网站，可选不同词库",
+      "logo": "https://00388388.xyz/asset/logos/coolielts.webp"
+    },
+    {
+      "category": "听力测试",
+      "name": "Lingobell",
+      "url": "https://lingobell.fun/",
+      "description": "可爱又实用的听力训练网站，听完视频给你阅读，跟读及填空训练",
+      "logo": "https://00388388.xyz/asset/logos/lingobell.webp"
+    },
+    {
+      "category": "听力测试",
+      "name": "爱听写",
+      "url": "https://www.idictation.cn/",
+      "description": "一个可以做雅思听力原文和单词精听训练的网站，听完后需复习句子",
+      "logo": "https://00388388.xyz/asset/logos/idictation.webp"
+    },
+    {
+      "category": "听力测试",
+      "name": "ListenAndWrite",
+      "url": "https://www.listen-and-write.com/",
+      "description": "播一段视频或音频并准确打出你听到的句子，多为母语者阅读，有一定难度",
+      "logo": "https://00388388.xyz/asset/logos/listenandwrite.webp"
+    },
+    {
+      "category": "听力测试",
+      "name": "LyricsTraining",
+      "url": "https://lyricstraining.com/",
+      "description": "一个听歌曲填单词的网站，在听歌同时练听力，好玩又硬核",
+      "logo": "https://00388388.xyz/asset/logos/lyricstraining.webp"
+    },
+    {
+      "category": "记词方法",
+      "name": "词汇量测试工具",
+      "url": "https://preply.com/en/learn/english/test-your-vocab",
+      "description": "5分钟左右的测试，了解你的词汇量水平",
+      "logo": "https://00388388.xyz/asset/logos/preply.webp"
+    },
+    {
+      "category": "记词方法",
+      "name": "英语词汇大揭秘",
+      "url": "https://www.bilibili.com/video/BV15Y4y1p7mL/?share_source=copy_web&vd_source=21db7a1e1a32f5639712495925c1fe93",
+      "description": "英语词汇来源和发展的揭秘讲解，让你对英语词汇有更深层认识",
+      "logo": "https://00388388.xyz/asset/logos/englishrabbit.webp"
+    },
+    {
+      "category": "记词方法",
+      "name": "英语构词法",
+      "url": "https://www.bilibili.com/video/BV1r5411w7TY/?share_source=copy_web&vd_source=21db7a1e1a32f5639712495925c1fe93",
+      "description": "带你认识英语单词的构成规律和法则，背单词必不可少的\"加速器\"",
+      "logo": "https://00388388.xyz/asset/logos/englishrabbit.webp"
+    },
+    {
+      "category": "记词方法",
+      "name": "22000单词分类速记",
+      "url": "https://pan.quark.cn/s/cc6f9a9189a6",
+      "description": "一份将22000常用英语单词进行分类及词汇构成讲解的教学",
+      "logo": "https://00388388.xyz/asset/logos/22000vocab.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "QwertyLearner",
+      "url": "https://qwerty.kaiyi.cool/",
+      "description": "记单词与键盘打字相结合的在线背词工具，大脑+肌肉记忆记得更牢",
+      "logo": "https://00388388.xyz/asset/logos/qwertylearner.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "TypeWords",
+      "url": "https://2study.top/",
+      "description": "高效的在线打子背词默写工具，词库齐全，且有错词本/简词本/及教材书籍",
+      "logo": "https://00388388.xyz/asset/logos/typewords.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "WordForest",
+      "url": "https://wordforest.cn/",
+      "description": "简介实用在线背单词工具，词库全，并有单词游戏/文章阅读灯多种功能",
+      "logo": "https://00388388.xyz/asset/logos/wordforest.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "单词之风",
+      "url": "https://word-wind.pages.dev/",
+      "description": "极简无广无废话的背单词工具，专注最基本的背词功能",
+      "logo": "https://00388388.xyz/asset/logos/wordwind.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "DuckyEnglish",
+      "url": "https://duckyenglish.com/",
+      "description": "在线雅思背词练习工具，给出中文释义填写对应单词，蛮硬核的",
+      "logo": "https://00388388.xyz/asset/logos/duckyenglish.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "WordsFunny",
+      "url": "https://wordsfunny.com/",
+      "description": "简洁高效在线背单词工具，超全单词词库，甚至囊括各种版本教科书",
+      "logo": "https://00388388.xyz/asset/logos/wordsfunny.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "XXEnglish",
+      "url": "https://www.xxenglish.com/root",
+      "description": "可以查询英语词汇词根词缀大全的工具",
+      "logo": "https://00388388.xyz/asset/logos/xxenglish.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "ToastFish",
+      "url": "https://pan.quark.cn/s/e8ee1320a6b7",
+      "description": "让你利用Windows通知栏安全隐蔽地背单词的软件",
+      "logo": "https://00388388.xyz/asset/logos/toastfish.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "DWords弹幕式背单词工具",
+      "url": "https://pan.quark.cn/s/d7d729166266",
+      "description": "一个把英语单词变成弹幕显示在屏幕上的记单词工具",
+      "logo": "https://00388388.xyz/asset/logos/dwords.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "VISUWORDS™",
+      "url": "https://visuwords.com/",
+      "description": "一个自动生成知识图谱的图形化字典工具",
+      "logo": "https://00388388.xyz/asset/logos/visuwords.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "英语词库-上千本词书大全",
+      "url": "https://pan.quark.cn/s/804215007692",
+      "description": "一份超全的单词词库电子版，打包整理好适合导入各种第三方工具使用",
+      "logo": "https://00388388.xyz/asset/logos/vocabbook.webp"
+    },
+    {
+      "category": "记词工具",
+      "name": "幕境MuJing",
+      "url": "https://pan.quark.cn/s/f8f51e3d3c53",
+      "description": "能将你本地的英语影视资源变成单词记忆、影子跟读和词汇拼写训练素材的工具",
+      "logo": "https://00388388.xyz/asset/logos/mujing.webp"
+    },
+    {
+      "category": "口语教学",
+      "name": "初学英语口语教程",
+      "url": "https://pan.quark.cn/s/c7a1008ea9b3",
+      "description": "超细致的基础口语教学，从生活中各个场景入手教你掌握常用英语口语",
+      "logo": "https://00388388.xyz/asset/logos/preleveloral.webp"
+    },
+    {
+      "category": "口语教学",
+      "name": "剑桥英语口语教程",
+      "url": "https://pan.quark.cn/s/86626eee3f3a",
+      "description": "剑桥流利生活口语教程，分初中高三个等级，适合不同水平的人群",
+      "logo": "https://00388388.xyz/asset/logos/cambridgespokenenglish.webp"
+    },
+    {
+      "category": "口语教学",
+      "name": "外贸英语口语教学",
+      "url": "https://pan.quark.cn/s/a6532ee6297c",
+      "description": "颗粒度超细的外贸口语教学课程，涵盖了外贸工作中的各个场景应用",
+      "logo": "https://00388388.xyz/asset/logos/waimaoenglish.webp"
+    },
+    {
+      "category": "口语教学",
+      "name": "英语口语学习方法&思维",
+      "url": "https://pan.quark.cn/s/ad323c70ecc7",
+      "description": "一份课程向你讲解如何正确学习口语，如何解决说英语过程中的问题",
+      "logo": "https://00388388.xyz/asset/logos/spokenskill.webp"
+    },
+    {
+      "category": "口语教学",
+      "name": "BBC英式发音教学",
+      "url": "https://www.bilibili.com/video/BV1Y4411M7Ac/?share_source=copy_web&vd_source=21db7a1e1a32f5639712495925c1fe93",
+      "description": "最正统的英音发音教程，BBC官网公开的发音教程",
+      "logo": "https://00388388.xyz/asset/logos/britishaccent.webp"
+    },
+    {
+      "category": "口语教学",
+      "name": "美式发音教学",
+      "url": "https://pan.quark.cn/s/87334957ecdf",
+      "description": "一份课程教你如何说一口标准美式英语",
+      "logo": "https://00388388.xyz/asset/logos/americaaccent.webp"
+    },
+    {
+      "category": "口语练习",
+      "name": "音客英语",
+      "url": "https://yinke.jinguizi07.cn/landing",
+      "description": "超赞影子跟读练习神器，配有复述训练提升口语流畅度，听力训练也很好用",
+      "logo": "https://00388388.xyz/asset/logos/yinke.webp"
+    },
+    {
+      "category": "口语练习",
+      "name": "hispeaking",
+      "url": "https://hispeaking.com/",
+      "description": "专业影子跟读训练工具，可控制单句播放跟读，支持上传自己的跟读素材",
+      "logo": "https://00388388.xyz/asset/logos/hispeaking.webp"
+    },
+    {
+      "category": "口语练习",
+      "name": "Myshell-AI",
+      "url": "https://app.myshell.ai/",
+      "description": "口语练习AI机器人，搭载Chatgpt/DeepSeek/Claude模型，语音识别准",
+      "logo": "https://00388388.xyz/asset/logos/myshellai.webp"
+    },
+    {
+      "category": "口语练习",
+      "name": "Speechling",
+      "url": "https://speechling.com/zh/",
+      "description": "非营利性口语练习平台，提供多种口语训练项目，并有志愿者提供反馈",
+      "logo": "https://00388388.xyz/asset/logos/speechling.webp"
+    },
+    {
+      "category": "口语练习",
+      "name": "豆包AI-日常口语聊天",
+      "url": "https://doubao.com/bot/TOCqWCdB",
+      "description": "英语口语聊天搭子AI，用来做些日常口语训练挺不错",
+      "logo": "https://00388388.xyz/asset/logos/doubaoai.webp"
+    },
+    {
+      "category": "口语练习",
+      "name": "豆包AI-雅思口语模拟",
+      "url": "https://doubao.com/bot/iJIgXism",
+      "description": "一个可以模拟雅思口语考试的AI，适合用来练手",
+      "logo": "https://00388388.xyz/asset/logos/doubaoai.webp"
+    },
+    {
+      "category": "口语测试",
+      "name": "InstaSpeak-AI",
+      "url": "https://app.insta-speak.com/",
+      "description": "口语测试好物，录音一分钟帮你分析口语的流利度，发音准确性和词汇量",
+      "logo": "https://00388388.xyz/asset/logos/instaspeak.webp"
+    },
+    {
+      "category": "口语测试",
+      "name": "Speechace",
+      "url": "https://www.speechace.com/",
+      "description": "好用的在线英语口音&流利度测试器，并带有录音对比打分功能",
+      "logo": "https://00388388.xyz/asset/logos/speechace.webp"
+    },
+    {
+      "category": "口语测试",
+      "name": "Speak&Improve",
+      "url": "https://speakandimprove.com/",
+      "description": "剑桥大学免费口语练习机器人，通过录音判断你口语能力，并提供准确评分",
+      "logo": "https://00388388.xyz/asset/logos/SpeakImprove.webp"
+    },
+    {
+      "category": "口语测试",
+      "name": "SmallTalk",
+      "url": "https://smalltalk2.me/",
+      "description": "比较专业的口语等级评测工具，首次免费使用，可以试试",
+      "logo": "https://00388388.xyz/asset/logos/smalltalk.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "雅思写作教学-Vince9120",
+      "url": "https://www.bilibili.com/video/BV145411a7ST/?share_source=copy_web&vd_source=21db7a1e1a32f5639712495925c1fe93",
+      "description": "主攻雅思、托福考试英语写作的up，注重论点的构思和行文写作逻辑的讲解",
+      "logo": "https://00388388.xyz/asset/logos/Vince9120.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "研英写作教学-Fiona的英语美食",
+      "url": "https://www.bilibili.com/video/BV1bnreYQE4m",
+      "description": "专注研英作文的讲解，喜欢从外刊中提炼高级表达，总结出新颖的写作模板",
+      "logo": "https://00388388.xyz/asset/logos/fionaeng.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "英文学术类写作教学-Scribbr",
+      "url": "https://www.youtube.com/@Scribbr-us",
+      "description": "专门教你学术类写作方法技巧的油管Up，比较适合留子们学习",
+      "logo": "https://00388388.xyz/asset/logos/scribbr.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "商务英语邮件写作课程",
+      "url": "https://pan.quark.cn/s/661397895564",
+      "description": "一份细致的工作环境英语邮件的撰写教学，囊括了各种邮件类型",
+      "logo": "https://00388388.xyz/asset/logos/write-email.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "7ESL-英语写作教程",
+      "url": "https://www.bilibili.com/video/BV1Gz421k7vm/?share_source=copy_web&vd_source=21db7a1e1a32f5639712495925c1fe93",
+      "description": "国外教育机构7ESL出品的系统英语写作教程，从语法到写作技巧逐步讲解",
+      "logo": "https://00388388.xyz/asset/logos/7esl.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "杜克大学英文写作教程",
+      "url": "https://www.bilibili.com/video/BV1bnreYQE4m",
+      "description": "杜克大学女教授的系统性英文写作课，锻炼写作技巧/英文思维和逻辑",
+      "logo": "https://00388388.xyz/asset/logos/Duke_University.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "上外超实用基础英语写作课",
+      "url": "https://www.bilibili.com/video/BV1J7411b7Kw",
+      "description": "上海外国语大学出品的超实用基础写作课程，从浅入深教你写英语作文",
+      "logo": "https://00388388.xyz/asset/logos/Shanghai_International_Studies_University.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "TED教育-写作技巧",
+      "url": "https://ed.ted.com/search?qs=writing",
+      "description": "TED教育官方出品的写作技巧知识讲解，并且有不同话题的视频方便积累素材",
+      "logo": "https://00388388.xyz/asset/logos/ted.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "SmashingDocs",
+      "url": "https://smashingdocs.com/",
+      "description": "专收集各类国外文档模版的网站，能学习各种应用文写法和参考各种工作模版",
+      "logo": "https://00388388.xyz/asset/logos/smashingdocs.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "GoodEmailCopy",
+      "url": "https://www.goodemailcopy.com/",
+      "description": "专门收集国知名公司邮件模版的网站，方便学习英文邮件写作",
+      "logo": "https://00388388.xyz/asset/logos/goodemailcopy.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "Emailspiration",
+      "url": "https://www.audienceful.com/inspiration",
+      "description": "收集全球知名公司营销邮件的资料站，很多很棒的学习案例",
+      "logo": "https://00388388.xyz/asset/logos/emailspiration.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "英语演讲稿合集",
+      "url": "https://pan.quark.cn/s/e507c0d65c9a",
+      "description": "各种英语演讲稿收集整理，小学到TED演讲都有，内容类似作文挺值得学习",
+      "logo": "https://00388388.xyz/asset/logos/speechdraft.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "AcademicPhrasebank",
+      "url": "https://www.phrasebank.manchester.ac.uk/",
+      "description": "曼切斯特大学建立的学术语料库，用于给学者参考学术写作的常用表达示例",
+      "logo": "https://00388388.xyz/asset/logos/academicphrasebank.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "English-Corpora",
+      "url": "https://www.english-corpora.org/",
+      "description": "用来查词句表达的使用频率的语料库网站，不确定表达是否地道用它查就好了",
+      "logo": "https://00388388.xyz/asset/logos/englishcorpus.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "Ludwig",
+      "url": "https://ludwig.guru/",
+      "description": "句子表达查询工具，能帮你快速检查句子的使用是否地道和高频",
+      "logo": "https://00388388.xyz/asset/logos/ludwig.webp"
+    },
+    {
+      "category": "写练工具",
+      "name": "Write&Improve",
+      "url": "https://writeandimprove.com/free",
+      "description": "剑桥官方的免费英语写作批改工具，自动反馈需润色地方，并设不同等级",
+      "logo": "https://00388388.xyz/asset/logos/cambridgespokenenglish.webp"
+    },
+    {
+      "category": "写练工具",
+      "name": "Essay-Art",
+      "url": "https://www.essay.art//",
+      "description": "免费AI写作批改工具，有雅思/托福/GRE写作多类型批改，并有分数评估",
+      "logo": "https://00388388.xyz/asset/logos/essayart.webp"
+    },
+    {
+      "category": "写练工具",
+      "name": "IELTS9-ME",
+      "url": "https://www.ielts9.me/",
+      "description": "搭载GPT4的雅思作文批改和评分工具，提交作文就有分数评估和润色建议",
+      "logo": "https://00388388.xyz/asset/logos/ielts9.webp"
+    },
+    {
+      "category": "写练工具",
+      "name": "ProWritingAid",
+      "url": "https://launchpad.prowritingaid.com/",
+      "description": "免费写作辅助工具，带语法检查和句子润色功能，支持多种写作风格",
+      "logo": "https://00388388.xyz/asset/logos/prowritingaid.webp"
+    },
+    {
+      "category": "写练工具",
+      "name": "Grammarly",
+      "url": "https://www.grammarly.com/",
+      "description": "写作语法批改和润色工具，基本都知道就不多介绍了",
+      "logo": "https://00388388.xyz/asset/logos/grammarly.webp"
+    },
+    {
+      "category": "翻译工具",
+      "name": "DeepL",
+      "url": "https://www.deepl.com/",
+      "description": "质量比较高的翻译神器，学术翻译方面比较强，并且支持自定义术语表",
+      "logo": "https://00388388.xyz/asset/logos/deepl.webp"
+    },
+    {
+      "category": "写练工具",
+      "name": "Writer",
+      "url": "https://writer.com/",
+      "description": "剑桥官方的免费英语写作批改工具，自动反馈需润色地方，并设不同等级",
+      "logo": "https://00388388.xyz/asset/logos/writer.webp"
+    },
+    {
+      "category": "写练工具",
+      "name": "QuillBot",
+      "url": "https://quillbot.com/",
+      "description": "巨好用的写作辅助工具，同义替换功能最佳，也有语法检查、查重等多种功能",
+      "logo": "https://00388388.xyz/asset/logos/quillbot.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "Thesaurus",
+      "url": "https://www.thesaurus.com/",
+      "description": "写作时用来用去都那些词，显得词汇量少，可以试试这个搜索代替词的网站",
+      "logo": "https://00388388.xyz/asset/logos/thesaurus.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "JustTheWord",
+      "url": "https://www.just-the-word.com/",
+      "description": "单词用法查询网站，可快速查到某个单词的常用搭配用法",
+      "logo": "https://00388388.xyz/asset/logos/jtw.webp"
+    },
+    {
+      "category": "写作指导",
+      "name": "Linggle",
+      "url": "https://search.linggle.com/",
+      "description": "多功能查询工具，单词的地道用法/同义词/搭配用法都可以查",
+      "logo": "https://00388388.xyz/asset/logos/linggle.webp"
+    },
+    {
+      "category": "写练工具",
+      "name": "OnlineCorrection",
+      "url": "https://www.onlinecorrection.com/",
+      "description": "免费的英语语法、拼写、文体问题在线检查工具",
+      "logo": "https://00388388.xyz/asset/logos/onlinecorrection.webp"
+    },
+    {
+      "category": "写练工具",
+      "name": "Harper",
+      "url": "https://writewithharper.com/",
+      "description": "轻便实用的开源英语语法检查器，相当于免费版Grammarly",
+      "logo": "https://00388388.xyz/asset/logos/harper.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "EnjoyAI",
+      "url": "https://pan.quark.cn/s/643c0494c661",
+      "description": "一个超全能+实用的英语学习AI辅助工具",
+      "logo": "https://00388388.xyz/asset/logos/enjoyai.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "句乐部",
+      "url": "https://julebu.co/",
+      "description": "游戏化的英语学习网站，包括了跟读，听写，连词成句等多种学习方式",
+      "logo": "https://00388388.xyz/asset/logos/julebu.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "EAPFoundation",
+      "url": "https://www.eapfoundation.com/",
+      "description": "专注于学术英语写作、阅读、听力、口语全方位训练提升的网站",
+      "logo": "https://00388388.xyz/asset/logos/EAP.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "LingoHut",
+      "url": "https://www.lingohut.com/zh",
+      "description": "可在线免费学45种外语的良心网站",
+      "logo": "https://00388388.xyz/asset/logos/lingohut.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "Notolang",
+      "url": "https://notolang.com/",
+      "description": "可以记录英语学习笔记，并将笔记转成听力抄写和影子跟读等训练的实用工具",
+      "logo": "https://00388388.xyz/asset/logos/notolang.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "LanguageToolsDirectory",
+      "url": "https://languagetools.directory/",
+      "description": "发现最好语言学习工具网站，输你想学语言，马上列出该语言最佳学习工具",
+      "logo": "https://00388388.xyz/asset/logos/LanguageToolsDirectory.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "ClassCentral",
+      "url": "https://www.classcentral.com/",
+      "description": "一个网站就能搜索全球各大名校发布的免费课程",
+      "logo": "https://00388388.xyz/asset/logos/centralclass.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "38门小语种学习资料合集",
+      "url": "https://pan.quark.cn/s/424cff8d4bb7",
+      "description": "包含俄语、法语、意大利语、葡萄牙语、泰语等多个小语种学习资料",
+      "logo": "https://00388388.xyz/asset/logos/xiaoyuzhong.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "EnglishDaily",
+      "url": "https://englishdaily.ai/",
+      "description": "免费AI英语学习平台，每日提供高质量学习素材与练习提高你的听说读写能力",
+      "logo": "https://00388388.xyz/asset/logos/englishdaily.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "FluentDictation",
+      "url": "https://www.englearner.site/cn/FluentDictation",
+      "description": "丢个油管视频链接就能变成精听、影子跟读及发音教学训练的强大工具！",
+      "logo": "https://00388388.xyz/asset/logos/fluentdictation.webp"
+    },
+    {
+      "category": "综合工具",
+      "name": "哇学社",
+      "url": "https://www.englearner.site/cn/%E5%93%87%E5%AD%A6%E7%A4%BE",
+      "description": "针对不同需要提供各类英语教程，并有听写、拼写和中译英训练的综合性工具",
+      "logo": "https://00388388.xyz/asset/logos/waxueshe.webp"
+    },
+    {
+      "category": "考雅专区",
+      "name": "雅思最全资料合集",
+      "url": "https://pan.quark.cn/s/f32d9c3d8803",
+      "description": "雅思最新最全真题、教材、网课资源合集",
+      "logo": "https://00388388.xyz/asset/logos/IELTS.webp"
+    },
+    {
+      "category": "考雅专区",
+      "name": "IELTS-Online-Tests",
+      "url": "https://ieltsonlinetests.com/zh-hans/ielts-exam-library",
+      "description": "能免费在线做雅思测试的网站，提供各种在线模拟题/真题试卷供学生做题",
+      "logo": "https://00388388.xyz/asset/logos/iot.webp"
+    },
+    {
+      "category": "考雅专区",
+      "name": "雅思真题在线听力音频",
+      "url": "https://kbtxwer.github.io/IELTS/#IELTS",
+      "description": "专门收集雅思真题听力音频的站点，可以随时在线播放雅思听力",
+      "logo": "https://00388388.xyz/asset/logos/ieltslistening.webp"
+    },
+    {
+      "category": "考雅专区",
+      "name": "老烤鸭雅思",
+      "url": "http://www.laokaoya.com/",
+      "description": "分享雅思备考技巧，考试方法，留学申请教学等相关资讯的网站",
+      "logo": "https://00388388.xyz/asset/logos/laokaoya.webp"
+    },
+    {
+      "category": "考雅专区",
+      "name": "GEL-IELTS-雅思机考模拟",
+      "url": "https://cdielts.gelielts.com/",
+      "description": "雅思官方推出的机考模拟系统，在线模拟雅思真题考试（需要先注册）",
+      "logo": "https://00388388.xyz/asset/logos/GELIELTS.webp"
+    },
+    {
+      "category": "考雅专区",
+      "name": "AI备考雅思口语考试",
+      "url": "https://learningprompt.wiki/zh-Hans/docs/ai-101/best-practice/learning/learning-IELTS",
+      "description": "一份教你如何利用AI工具进行雅思口语考试的心得分享，可供学习",
+      "logo": "https://00388388.xyz/asset/logos/aiielts.webp"
+    },
+    {
+      "category": "考雅专区",
+      "name": "英语留学相关资料汇总",
+      "url": "https://pan.quark.cn/s/a80137a445f7",
+      "description": "解答各种英语留学相关问题的资料汇总，例如怎么申学校，准备什么资料等",
+      "logo": "https://00388388.xyz/asset/logos/liuxue.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "DenoPark",
+      "url": "https://denopark.com/",
+      "description": "一个用玩游戏方式背单词的网站，支持多人联机协助",
+      "logo": "https://00388388.xyz/asset/logos/denopark.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "Games-to-learn-English",
+      "url": "https://www.gamestolearnenglish.com/",
+      "description": "英语语法小游戏网站，通过游戏提升你的语法/词汇/听力能力",
+      "logo": "https://00388388.xyz/asset/logos/gamestolearnenglish.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "Wordle",
+      "url": "https://www.fanwa.com//",
+      "description": "可以免费玩国外知名游戏Wordle（猜词）的站点，挑战你的词汇量",
+      "logo": "https://00388388.xyz/asset/logos/wordle.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "ESLGamesPlus",
+      "url": "https://www.eslgamesplus.com/",
+      "description": "面向儿童的教育平台，有丰富的互动游戏，适合做儿童英语启蒙",
+      "logo": "https://00388388.xyz/asset/logos/eslgames.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "LittleAlchemy",
+      "url": "https://littlealchemy2.com/",
+      "description": "化学知识普及游戏，用有趣的方式记住不少化学相关英语词汇和化学知识",
+      "logo": "https://00388388.xyz/asset/logos/littlealchemy2.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "HelpfulGames",
+      "url": "https://www.helpfulgames.com/",
+      "description": "各式各样的英语小游戏锻炼你的听说读写能力",
+      "logo": "https://00388388.xyz/asset/logos/helpfulgames.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "Knoword",
+      "url": "https://knoword.com/",
+      "description": "硬核猜词游戏，限定时间内给出英文释义和字母开头让你猜单词",
+      "logo": "https://00388388.xyz/asset/logos/knoword.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "SpellingBee",
+      "url": "https://www.visualthesaurus.com/bee/play",
+      "description": "听单词的读音，尝试拼写出正确的答案",
+      "logo": "https://00388388.xyz/asset/logos/spellingbee.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "HumanBrainCloud",
+      "url": "https://www.humanbraincloud.com/",
+      "description": "多人词语联想游戏，给出一个词后快速写出相关词，记忆词汇的好方法",
+      "logo": "https://00388388.xyz/asset/logos/human-brain-cloud.webp"
+    },
+    {
+      "category": "英语游戏",
+      "name": "AtomicLearning",
+      "url": "https://en.atomiclearning.app/",
+      "description": "一个听写挑战游戏，每日给出难易两道听力句子让你写出原文，非常硬核",
+      "logo": "https://00388388.xyz/asset/logos/atomiclearning.webp"
+    },
+    {
+      "category": "出国助手",
+      "name": "Wikivoyage",
+      "url": "https://zh.wikivoyage.org/wiki/%E9%A6%96%E9%A1%B5",
+      "description": "一个基于维基百科所整理的全球各地的旅游指南宝库",
+      "logo": "https://00388388.xyz/asset/logos/Wikivoyage.webp"
+    },
+    {
+      "category": "出国助手",
+      "name": "VisaList",
+      "url": "https://visalist.io/",
+      "description": "一个网站查遍世界各国的签证攻略",
+      "logo": "https://00388388.xyz/asset/logos/visalist.webp"
+    },
+    {
+      "category": "出国助手",
+      "name": "Citymapper",
+      "url": "https://citymapper.com/",
+      "description": "能查询全球实时交通信息和交通路线规划的神器",
+      "logo": "https://00388388.xyz/asset/logos/citymapper.webp"
+    },
+    {
+      "category": "出国助手",
+      "name": "一亩三分地",
+      "url": "https://www.1point3acres.com/",
+      "description": "海外最大华人社区论坛，很多留学、求职、签证、海外生活相关内容讨论",
+      "logo": "https://00388388.xyz/asset/logos/yimu.webp"
+    },
+    {
+      "category": "出国助手",
+      "name": "2小时速懂旅游必备英语",
+      "url": "https://pan.quark.cn/s/3ed5ee1fa1c8",
+      "description": "一份出国旅游前临急抱佛脚用的旅游常用英语教学",
+      "logo": "https://00388388.xyz/asset/logos/2hourtravel.webp"
+    },
+    {
+      "category": "出国助手",
+      "name": "30天搞定出国生存英语",
+      "url": "https://pan.quark.cn/s/f5ae84139e9a",
+      "description": "一份较为详细的旅游英语教学，拆分各个出国旅游的场景进行精讲",
+      "logo": "https://00388388.xyz/asset/logos/30travel.webp"
+    }
+  ]
+}
